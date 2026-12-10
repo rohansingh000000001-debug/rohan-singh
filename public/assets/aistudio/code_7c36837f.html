@@ -1,0 +1,323 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile — SAHWAJPUR GROUP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'main-bg': '#080B14',
+        'secondary-bg': '#101522',
+        'card-bg': '#151B2B',
+        'surface-hover': '#1C2438',
+        'surface-glass': '#151B2BCC',
+        'primary-accent': '#8B5CF6',
+        'primary-solid': '#6D3BD7',
+        'on-primary-solid': '#FFFFFF',
+        'primary-soft': '#23005C',
+        'primary-tint': '#E9DDFF',
+        'secondary-accent': '#3B82F6',
+        'secondary-soft': '#001A42',
+        'secondary-tint': '#D8E2FF',
+        'highlight': '#A78BFA',
+        'main-text': '#FFFFFF',
+        'secondary-text': '#94A3B8',
+        'muted-text': '#64748B',
+        'border-subtle': '#252D40',
+        'border-active': '#4C3A85',
+        'success': '#22C55E',
+        'success-soft': '#052E16',
+        'warning': '#F59E0B',
+        'warning-soft': '#451A03',
+        'error': '#EF4444',
+        'error-soft': '#450A0A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-main-bg text-main-text font-body antialiased">
+  <div class="min-h-[1024px] max-w-[1440px] mx-auto flex bg-main-bg" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- LEFT SIDEBAR (Shared App Shell) -->
+    <aside class="w-64 shrink-0 bg-secondary-bg border-r border-border-subtle min-h-[1024px] flex flex-col justify-between p-gutter-md sticky top-0 self-start" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <svg width="36" height="36" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="sgGradProf" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#8B5CF6"></stop>
+                <stop offset="100%" stop-color="#3B82F6"></stop>
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="14" fill="url(#sgGradProf)"></rect>
+            <path d="M19.5 16.5C17 16.5 15 18 15 20.2C15 22.5 17.2 23.4 19.6 24C22 24.6 23.5 25.5 23.5 27.6C23.5 29.8 21.6 31.5 18.8 31.5C16.6 31.5 15 30.5 14 29.2" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"></path>
+            <path d="M33.5 19.5C32.4 17.7 30.5 16.5 28.2 16.5C24.8 16.5 22.5 19.3 22.5 24C22.5 28.7 24.8 31.5 28.2 31.5C31.2 31.5 33.5 29.5 33.5 26.5V24.5H28.8" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-main-text">SAHWAJPUR</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-highlight">Hazaar Yaadein ❤️</span>
+          </div>
+        </a>
+
+        <nav aria-label="Main navigation" class="flex flex-col gap-gutter-xs">
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">explore</span>
+            <span data-design-text-token="label-lg">Explore</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">group</span>
+            <span data-design-text-token="label-lg">Friends</span>
+          </a>
+          <a href="#" class="flex items-center justify-between px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-title-md">chat_bubble</span>
+              <span data-design-text-token="label-lg">Messages</span>
+            </span>
+            <span data-design-text-token="label-sm" class="px-2 py-0.5 rounded-full bg-primary-solid text-on-primary-solid font-label text-label-sm tabular-nums">4</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">diversity_3</span>
+            <span data-design-text-token="label-lg">Groups</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">auto_stories</span>
+            <span data-design-text-token="label-lg">Stories</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">movie</span>
+            <span data-design-text-token="label-lg">Reels</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">calendar_month</span>
+            <span data-design-text-token="label-lg">Events</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">sports_esports</span>
+            <span data-design-text-token="label-lg">Games Zone</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">photo_library</span>
+            <span data-design-text-token="label-lg">Gallery</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">folder_shared</span>
+            <span data-design-text-token="label-lg">Files</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-md px-gutter-md py-2.5 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">settings</span>
+            <span data-design-text-token="label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <a href="#" class="flex items-center gap-gutter-sm p-gutter-sm rounded-lg bg-primary-soft border border-border-active">
+        <div class="relative shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6Zhw6wPpGWb2PfKBLl3wl4RsIxNM2FliCVmcSDVbGkG1CzakBLrYZkeNBskM5mBH879Gy8BGWZQyz6dmmlxbfh_pciIA9e3vlliI9NjT3aFqo26Pwwv3DsdDJQ1pvrutH2fSnd8iArldyuUSitAi_w5YoxdH25WMZfVyD4Shz0rZzTZs_a9_mQRFWIGittFaPcXTSIniKn5NdRzOxGVWig9V-c5cIZJclgKNpzdMRI5VPaoagNQ" alt="Aarav Sharma" class="w-10 h-10 rounded-full object-cover">
+          <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-success border-2 border-card-bg"></span>
+        </div>
+        <div class="flex flex-col min-w-0 flex-1">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-main-text">Aarav Sharma</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-highlight">@aarav.sharma</span>
+        </div>
+        <span class="material-symbols-outlined text-title-md text-highlight">chevron_right</span>
+      </a>
+    </aside>
+
+    <!-- MAIN PROFILE CONTENT -->
+    <main class="flex-1 min-w-0 px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg max-w-5xl mx-auto">
+
+      <!-- Cover & Profile Header Card -->
+      <section class="rounded-xl bg-card-bg border border-border-subtle overflow-hidden shadow-lg">
+        <div class="relative h-56 w-full">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8wN1WnPzvqR-9LuSOTmbAhYor6XHtGqxe1WjR1svghTm-cCDP7jy3EXnql5CfIBogmbCoD3gbRmqNiPJNGMiOwZtZmZUz77kh5akx43AapeVQEyk9V6bHgQna6-cl6mDmQ7088LkQRpMkYbqXs8KCfBmZtm4EBj8Z4jpdjjfbuZnFOrgN0A85G-CSd_q0AuJt1EpRA-e8jYKzuIhb_-ajMRVfM8bKGgmQzJ0WCjs1InPCPM_Whv6M_PwWBfvqUvRYLA" alt="Sahwajpur riverside evening cover" class="w-full h-full object-cover">
+        </div>
+
+        <div class="px-gutter-lg pb-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md -mt-12 relative z-10">
+            <div class="flex items-end gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6Zhw6wPpGWb2PfKBLl3wl4RsIxNM2FliCVmcSDVbGkG1CzakBLrYZkeNBskM5mBH879Gy8BGWZQyz6dmmlxbfh_pciIA9e3vlliI9NjT3aFqo26Pwwv3DsdDJQ1pvrutH2fSnd8iArldyuUSitAi_w5YoxdH25WMZfVyD4Shz0rZzTZs_a9_mQRFWIGittFaPcXTSIniKn5NdRzOxGVWig9V-c5cIZJclgKNpzdMRI5VPaoagNQ" alt="Aarav Sharma" class="w-28 h-28 rounded-full object-cover border-4 border-card-bg shadow-xl">
+              <div class="flex flex-col pb-1">
+                <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-main-text">Aarav Sharma</h1>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-highlight">@aarav.sharma</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-md bg-primary-solid text-on-primary-solid font-label text-label-lg hover:bg-primary-accent transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md">person_add</span>
+                <span data-design-text-token="label-lg">Add Friend</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-md bg-secondary-bg border border-border-subtle text-main-text font-label text-label-lg hover:bg-surface-hover transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md">chat_bubble</span>
+                <span data-design-text-token="label-lg">Message</span>
+              </button>
+            </div>
+          </div>
+
+          <p data-design-text-token="body-md" class="font-body text-body-md text-secondary-text max-w-prose">
+            Product designer, weekend cricketer, and Sahwajpur history buff. Capturing chai-time stories and neighborhood memories since 2021.
+          </p>
+
+          <!-- Profile Statistics -->
+          <div class="grid grid-cols-4 gap-gutter-md pt-gutter-md border-t border-border-subtle">
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-main-text tabular-nums">128</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">Posts</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-main-text tabular-nums">342</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">Friends</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-main-text tabular-nums">86</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">Photos</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-main-text tabular-nums">19</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary-text">Events Hosted</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tabs Bar -->
+      <nav aria-label="Profile sections" class="flex items-center gap-gutter-sm border-b border-border-subtle pb-gutter-sm">
+        <button type="button" class="px-gutter-md py-2 rounded-md bg-primary-soft text-highlight font-label text-label-lg">Posts</button>
+        <button type="button" class="px-gutter-md py-2 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">Photos</button>
+        <button type="button" class="px-gutter-md py-2 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">Videos</button>
+        <button type="button" class="px-gutter-md py-2 rounded-md text-secondary-text hover:bg-surface-hover hover:text-main-text font-label text-label-lg transition-colors duration-state-change">Friends</button>
+      </nav>
+
+      <!-- Two-Column Profile Body -->
+      <div class="grid grid-cols-12 gap-gutter-lg">
+        <!-- Left: Friends Preview -->
+        <aside class="col-span-4 flex flex-col gap-gutter-lg">
+          <section class="rounded-xl bg-card-bg border border-border-subtle p-gutter-md flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-main-text">Friends</h2>
+              <a href="#" data-design-text-token="label-sm" class="font-label text-label-sm text-highlight">See all 342</a>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <a href="#" class="flex flex-col gap-gutter-xs p-gutter-xs rounded-md hover:bg-surface-hover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJoyRl9edIKwA1f-P0XgxSKFqvHWycE23JFVUZbic3BfhBs3DsAdV-z2YHj2WcsKJLnFPuTQ0vraV-5WvSCcrPsq3_u6OcePMsFjBnohVdv5i72uCJreGpBYafkx22P8E--WiG8p_ILmlnZWTOLobqObZ79Zp4NNobOCtg7jt7XWcgjRtfNtLrD8AsPrNVOiRWO5k106IMH44qDgRf9XbEJlxLpPDXcMVJRPltFRjR15iquVaE" alt="Priya Nair" class="w-full h-24 object-cover rounded-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-main-text">Priya Nair</span>
+              </a>
+              <a href="#" class="flex flex-col gap-gutter-xs p-gutter-xs rounded-md hover:bg-surface-hover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbHuHXxBST1XmJVSOEIIpnmm2U6MrrpKPhx_Ld380Mna7afTE4JPCCHkXx-73C1DNFH5EVZ6XrUSY8aGR4B3MkhA-mmdLwvvkTmKOeHMWgQmRxZacpm_NBr3U5BfmxvqT_rTZxRXGkdjr-0mknv8F7PlJ2Jh7SsYLIBnplg3ZGLWar5p7RCR5suZIpQn8HiA96RHnc66kGaZrmVrMi5myFSWRLxIzTpRQxL4-tH-0c2w_QyMlTKA" alt="Rohan Verma" class="w-full h-24 object-cover rounded-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-main-text">Rohan Verma</span>
+              </a>
+              <a href="#" class="flex flex-col gap-gutter-xs p-gutter-xs rounded-md hover:bg-surface-hover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA9hfe0oevwsXGWhHltBfXOOPjnMpFiNbASEY_DfmH77DkFdB9H4-i8stDDWFaE4pMlaETtu12nwG_PQr4_hhaaJvVkO6TL2ArRn6Ue247IHtrq7zkfevyk9ldggeLdsNeaImapGmtll7zJvPaYTNJuwYFNwSjysMy4kxcj86LUdI_UX6enzWlMV_svlpVn_o-Zl-tQVYs8_IIhRa-R48arH7adBX4XdX4BUhUBDs2yqAj-YXSe4sI" alt="Ananya Gupta" class="w-full h-24 object-cover rounded-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-main-text">Ananya Gupta</span>
+              </a>
+              <a href="#" class="flex flex-col gap-gutter-xs p-gutter-xs rounded-md hover:bg-surface-hover">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrArjAymdkfaWlfodVyClQ3lAvnp_1EUukCTfiSg64A2HKGJqNl5pfCuHfjaxXf_ZgZ93JcjcmlrF50q4qoZ-o02oeiGYo06F8kq2z846I0YDcd0JvGcIdWlMAKR2XtjLssGlr5tvXb-dovqPGIus0j7l15VyPxrraqRzUtfTWn1YHqbS4z9FePIZaukv7eFlBMvn5sYONbS0_8Eujdj8QVEXNqJwN5f0yqiYJsOUsaxQgR712kTMg" alt="Kabir Mehta" class="w-full h-24 object-cover rounded-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-main-text">Kabir Mehta</span>
+              </a>
+            </div>
+          </section>
+        </aside>
+
+        <!-- Right: User Posts -->
+        <section class="col-span-8 flex flex-col gap-gutter-lg">
+          <article class="rounded-xl bg-card-bg border border-border-subtle p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-md">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6Zhw6wPpGWb2PfKBLl3wl4RsIxNM2FliCVmcSDVbGkG1CzakBLrYZkeNBskM5mBH879Gy8BGWZQyz6dmmlxbfh_pciIA9e3vlliI9NjT3aFqo26Pwwv3DsdDJQ1pvrutH2fSnd8iArldyuUSitAi_w5YoxdH25WMZfVyD4Shz0rZzTZs_a9_mQRFWIGittFaPcXTSIniKn5NdRzOxGVWig9V-c5cIZJclgKNpzdMRI5VPaoagNQ" alt="Aarav Sharma" class="w-10 h-10 rounded-full object-cover">
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-main-text">Aarav Sharma</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-secondary-text tabular-nums">Yesterday at 7:15 PM</span>
+              </div>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-main-text max-w-prose">
+              Evening walk along the Sahwajpur riverside promenade. Put up the winter lanterns for this weekend&#39;s meetup!
+            </p>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8wN1WnPzvqR-9LuSOTmbAhYor6XHtGqxe1WjR1svghTm-cCDP7jy3EXnql5CfIBogmbCoD3gbRmqNiPJNGMiOwZtZmZUz77kh5akx43AapeVQEyk9V6bHgQna6-cl6mDmQ7088LkQRpMkYbqXs8KCfBmZtm4EBj8Z4jpdjjfbuZnFOrgN0A85G-CSd_q0AuJt1EpRA-e8jYKzuIhb_-ajMRVfM8bKGgmQzJ0WCjs1InPCPM_Whv6M_PwWBfvqUvRYLA" alt="Sahwajpur riverside evening" class="w-full h-64 object-cover rounded-lg border border-border-subtle">
+            <footer class="flex items-center gap-gutter-lg pt-gutter-sm border-t border-border-subtle">
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-highlight font-label text-label-lg">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+                <span data-design-text-token="label-lg" class="tabular-nums">112</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-secondary-text hover:text-main-text font-label text-label-lg">
+                <span class="material-symbols-outlined text-title-md">chat_bubble</span>
+                <span data-design-text-token="label-lg" class="tabular-nums">24</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-gutter-xs text-secondary-text hover:text-main-text font-label text-label-lg">
+                <span class="material-symbols-outlined text-title-md">share</span>
+                <span data-design-text-token="label-lg" class="tabular-nums">9</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+      </div>
+
+    </main>
+  </div>
+
+
+</body></html>

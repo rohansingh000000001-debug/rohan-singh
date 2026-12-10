@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main-bg: #080B14;
+  --color-secondary-bg: #101522;
+  --color-card-bg: #151B2B;
+  --color-surface-hover: #1C2438;
+  --color-surface-glass: #151B2BCC;
+  --color-primary-accent: #8B5CF6;
+  --color-primary-solid: #6D3BD7;
+  --color-on-primary-solid: #FFFFFF;
+  --color-primary-soft: #23005C;
+  --color-primary-tint: #E9DDFF;
+  --color-secondary-accent: #3B82F6;
+  --color-secondary-soft: #001A42;
+  --color-secondary-tint: #D8E2FF;
+  --color-highlight: #A78BFA;
+  --color-main-text: #FFFFFF;
+  --color-secondary-text: #94A3B8;
+  --color-muted-text: #64748B;
+  --color-border-subtle: #252D40;
+  --color-border-active: #4C3A85;
+  --color-success: #22C55E;
+  --color-success-soft: #052E16;
+  --color-warning: #F59E0B;
+  --color-warning-soft: #451A03;
+  --color-error: #EF4444;
+  --color-error-soft: #450A0A;
+
+  --font-display: "Afacad Flux", sans-serif;
+  --font-headline: "Afacad Flux", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #080B14;
+    color: #FFFFFF;
+    font-family: "Instrument Sans", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  /* Custom subtle dark scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080B14;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #252D40;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #4C3A85;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

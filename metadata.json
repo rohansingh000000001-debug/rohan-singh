@@ -1,0 +1,6 @@
+{
+  "name": "SAHWAJPUR GROUP",
+  "description": "Ek Community, Hazaar Yaadein — A dark-themed community social network for Sahwajpur with feed, stories, reels, chats, events, games, gallery, and founder showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
